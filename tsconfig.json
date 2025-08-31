@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "target": "ES2020",                 // modern JS output
+    "module": "commonjs",               // Node.js default
+    "rootDir": "src",                   // source folder
+    "outDir": "dist",                   // compiled JS folder
+
+    /* Node.js Settings */
+    "lib": ["ES2020"],                  // features supported
+    "types": ["node", "express"],       // include Node + Express types
+    "esModuleInterop": true,            // allow default imports
+    "moduleResolution": "node",         // resolve like Node
+
+    /* Type Safety */
+    "strict": true,                     // all strict checks
+    "skipLibCheck": true,               // skip checking node_modules
+    "noUncheckedIndexedAccess": true,   // safer array/obj access
+    "exactOptionalPropertyTypes": true, // strict optional props
+
+    /* Build Options */
+    "sourceMap": true,                  // helpful for debugging
+    "declaration": true,                // generate .d.ts files
+    "declarationMap": true,             // source maps for .d.ts
+
+    /* Misc */
+    "isolatedModules": true,            // ensures files are safe to transpile
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src"],                   // include src folder
+  "exclude": ["node_modules", "dist"]   // ignore build artifacts
+}
